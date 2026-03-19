@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Resources</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#f1f5f9;color:#111}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    background:#fff;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo{font-weight:700;font-size:20px}
+
+.fb-btn{
+    background:#1877f2;
+    color:#fff;
+    width:40px;
+    height:40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:10px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+/* Accordion */
+.accordion{
+    background:#fff;
+    border-radius:12px;
+    margin-bottom:15px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+
+.accordion-header{
+    padding:15px 20px;
+    cursor:pointer;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-weight:600;
+}
+
+.accordion-header i{
+    color:#f97316;
+}
+
+.accordion-content{
+    display:none;
+    padding:10px 20px 15px;
+    border-top:1px solid #eee;
+}
+
+.item{
+    display:flex;
+    justify-content:space-between;
+    padding:10px 0;
+    border-bottom:1px solid #f1f1f1;
+    cursor:pointer;
+}
+
+.item:hover{
+    color:#f97316;
+}
+
+.open-btn{
+    font-size:12px;
+    color:#f97316;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">নিপাতনে সিদ্ধ</div>
+<div class="fb-btn" onclick="go('https://www.facebook.com/nssoftwares')"><i class="fab fa-facebook-f"></i></div>
+</header>
+
+<div class="container">
+
+<!-- Physics -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">
+<span><i class="fas fa-atom"></i> Physics</span>
+<i class="fas fa-chevron-down"></i>
+</div>
+<div class="accordion-content">
+<div class="item" onclick="go('https://drive.google.com/file/d/14rmq75cw-85hbT3hICfFTbN8KVxq0OFW/view')">অনুধাবনমূলক - Chapter 1-6 <span class="open-btn">Open</span></div>
+<div class="item" onclick="go('https://drive.google.com/file/d/1inEZ5TVlO3ciB47FJXPUwnhIpcgTytrR/view')">অনুধাবনমূলক - Chapter 7-12 <span class="open-btn">Open</span></div>
+<div class="item" onclick="go('https://drive.google.com/file/d/1JmrdcxEQeXW7-V21H78ed_llq2KNO8f8/view')">জ্ঞানমূলক Chapter 1-6 <span class="open-btn">Open</span></div>
+</div>
+</div>
+
+<!-- Math -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">
+<span><i class="fas fa-calculator"></i> Math</span>
+<i class="fas fa-chevron-down"></i>
+</div>
+<div class="accordion-content">
+<div class="item" onclick="go('https://drive.google.com/file/d/1feTpyY87RjBHALRSjhdjBFAwAcyqSVSB/view')">বহুনির্বাচনি - Chapter 1-5 <span class="open-btn">Open</span></div>
+<div class="item" onclick="go('https://drive.google.com/file/d/1e84jsZ5PfVF1dnhaZv30QnXVWOs6znQy/view')">বহুনির্বাচনি - Chapter 11-17 <span class="open-btn">Open</span></div>
+</div>
+</div>
+
+<!-- Higher Math -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">
+<span><i class="fas fa-square-root-alt"></i> Higher Math</span>
+<i class="fas fa-chevron-down"></i>
+</div>
+<div class="accordion-content">
+<div class="item" onclick="go('https://drive.google.com/file/d/1vmq23Lg86qIMtBkCsjV9fZHfPe7zBgPA/view')">Chapter 1-5 <span class="open-btn">Open</span></div>
+<div class="item" onclick="go('https://drive.google.com/file/d/1U8tnkE7oLfT-FpXxjlYBWzzP12BLiUvw/view')">Chapter 6-10 <span class="open-btn">Open</span></div>
+<div class="item" onclick="go('https://drive.google.com/file/d/1LP2BtWsucOm6vKKMqKXEyE9poR06i8Jj/view')">Chapter 11-14 <span class="open-btn">Open</span></div>
+</div>
+</div>
+
+<!-- Chemistry -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">
+<span><i class="fas fa-flask"></i> Chemistry</span>
+<i class="fas fa-chevron-down"></i>
+</div>
+<div class="accordion-content">
+<div class="item" onclick="go('https://drive.google.com/file/d/1r9xHkDCYq__wtk15hs2XQSR9wf6SOIvZ/view')">Chapter 6 <span class="open-btn">Open</span></div>
+<div class="item" onclick="go('https://drive.google.com/file/d/1KIqv8s5H8mT-ujQtTPPATLVC-eZe7XBU/view')">অনুধাবনমূলক - Chapter 1-6 <span class="open-btn">Open</span></div>
+<div class="item" onclick="go('https://drive.google.com/file/d/1ErWa8rLWWbQWPrOL3zV6RwhxyzIvETeN/view')">অনুধাবনমূলক - Chapter 7-12 <span class="open-btn">Open</span></div>
+</div>
+</div>
+
+<!-- ICT -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">
+<span><i class="fas fa-laptop-code"></i> ICT</span>
+<i class="fas fa-chevron-down"></i>
+</div>
+<div class="accordion-content">
+<div class="item" onclick="go('https://drive.google.com/file/d/1BbyI0Z-jIqLXezRloFmQeRAsnfUyCWwv/view')">MCQ Chapter 06 <span class="open-btn">Open</span></div>
+</div>
+</div>
+
+</div>
+
+<!-- Back to Home -->
+<div style="text-align:center;margin:30px 0;">
+<button onclick="go('index.html')" style="padding:10px 20px;border:none;background:#f97316;color:#fff;border-radius:8px;cursor:pointer;">
+<i class="fas fa-arrow-left"></i> Back to Home
+</button>
+</div>
+
+<script>
+function go(link){
+    window.open(link,'_blank');
+}
+
+function toggle(el){
+    let content = el.nextElementSibling;
+    content.style.display = content.style.display === 'block' ? 'none' : 'block';
+}
+</script>
+
+</body>
+</html>
